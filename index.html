@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIF JET DIGITAL PRINTING | Ganacsigaaga Waa Ganacsigeena!</title>
+    <meta name="description" content="ALIF JET DIGITAL PRINTING waxay bixisaa adeegyo daabacaad dijital oo tayo sare leh Soomaaliya. Waxaan ku takhasusay boorar, astaamayn gawaarida, boorarka, iyo wax ka badan.">
+    <meta name="keywords" content="Daabacaad Dijital, Soomaaliya, ALIF JET, Boorar, Kaararka Ganacsiga, Adeegyada Daabacaadda">
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-red: #E30613;
+            --primary-green: #00A651;
+            --white: #FFFFFF;
+            --light-gray: #F5F5F5;
+            --dark: #111111;
+            --dark-gray: #333333;
+            --font-main: 'Poppins', Arial, sans-serif;
+            --border-radius: 16px;
+            --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--dark-gray);
+            background-color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--dark);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-red), var(--primary-green));
+            border-radius: 2px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border: none;
+            transition: var(--transition-smooth);
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-red);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(227, 6, 19, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #c00510;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(227, 6, 19, 0.4);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background-color: var(--white);
+            color: var(--dark);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background-color: transparent;
+            color: var(--white);
+        }
+
+        .btn-green {
+            background-color: var(--primary-green);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(0, 166, 81, 0.3);
+        }
+        
+        .btn-green:hover {
+            background-color: #008a43;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 166, 81, 0.4);
+            color: var(--white);
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition-smooth);
+            padding: 20px 0;
+        }
+
+        header.scrolled {
+            padding: 10px 0;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .logo-top {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .logo-alif { color: var(--primary-red); }
+        .logo-jet { color: var(--primary-green); }
+        
+        header:not(.scrolled) .logo-alif { color: var(--primary-red); }
+        header:not(.scrolled) .logo-jet { color: var(--primary-green); }
+
+        .logo-bottom {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--dark);
+            letter-spacing: 2px;
+            margin-top: 2px;
+        }
+        
+        header:not(.scrolled) .logo-bottom { color: var(--white); }
+        header.scrolled .logo-bottom { color: var(--dark); }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        header:not(.scrolled) .nav-links a {
+            color: var(--white);
+        }
+
+        header.scrolled .nav-links a {
+            color: var(--dark);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-red);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        header:not(.scrolled) .nav-links .btn-primary {
+            color: var(--white);
+        }
+
+        header:not(.scrolled) .nav-links .btn-primary::after {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark);
+            background: none;
+            border: none;
+        }
+        
+        header:not(.scrolled) .mobile-menu-btn {
+            color: var(--white);
+        }
+
+        .hero {
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background-image: url('https://placehold.co/1920x1080/111111/FFFFFF?text=Premium+Printing+Press+Machinery');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(17, 17, 17, 0.9), rgba(17, 17, 17, 0.7));
+            z-index: 1;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 4.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            animation: slideUp 1s ease forwards;
+            opacity: 0;
+        }
+
+        .hero .subtitle {
+            font-size: 2rem;
+            font-weight: 300;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+            animation: slideUp 1s ease 0.2s forwards;
+            opacity: 0;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+            color: #ddd;
+            animation: slideUp 1s ease 0.4s forwards;
+            opacity: 0;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            animation: slideUp 1s ease 0.6s forwards;
+            opacity: 0;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            animation: bounce 2s infinite;
+            color: var(--white);
+            font-size: 1.5rem;
+            opacity: 0.7;
+        }
+
+        .about {
+            background-color: var(--light-gray);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary-red);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        
+        .about-features {
+            list-style: none;
+            margin-top: 30px;
+        }
+        
+        .about-features li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            font-weight: 500;
+        }
+        
+        .about-features i {
+            color: var(--primary-green);
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+
+        .about-img {
+            position: relative;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .about-img img {
+            width: 100%;
+            border-radius: var(--border-radius);
+            transition: transform 0.5s ease;
+        }
+        
+        .about-img:hover img {
+            transform: scale(1.05);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.03);
+            z-index: 1;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: linear-gradient(135deg, rgba(227, 6, 19, 0.05), rgba(0, 166, 81, 0.05));
+            transition: var(--transition-smooth);
+            z-index: -1;
+            border-radius: var(--border-radius);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .service-card:hover::before {
+            height: 100%;
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--light-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            font-size: 2rem;
+            color: var(--primary-red);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-icon {
+            background-color: var(--primary-red);
+            color: var(--white);
+        }
+        
+        .service-card:nth-child(even):hover .service-icon {
+            background-color: var(--primary-green);
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        .why-us {
+            background-color: var(--dark);
+            color: var(--white);
+        }
+
+        .why-us .section-header h2 {
+            color: var(--white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(5px);
+            transition: var(--transition-smooth);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--primary-green);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            color: var(--white);
+            font-size: 1.2rem;
+        }
+
+        .stats {
+            background: linear-gradient(135deg, var(--primary-red), #9e030c);
+            color: var(--white);
+            padding: 60px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+            gap: 30px;
+        }
+
+        .stat-item .counter {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .stat-item p {
+            font-size: 1.1rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        .testimonials {
+            background-color: var(--light-gray);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            position: relative;
+        }
+        
+        .testimonial-card::after {
+            content: '\f10e';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            font-size: 3rem;
+            color: rgba(0, 166, 81, 0.1);
+        }
+
+        .stars {
+            color: #FFD700;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: var(--dark-gray);
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .client-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .client-name h4 {
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .client-name span {
+            font-size: 0.85rem;
+            color: #777;
+        }
+
+        .contact {
+            background-color: var(--primary-green);
+            color: var(--white);
+            position: relative;
+        }
+        
+        .contact .section-header h2 {
+            color: var(--white);
+        }
+        
+        .contact .section-header h2::after {
+            background: var(--white);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: var(--border-radius);
+            padding: 50px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            margin-right: 20px;
+            width: 50px;
+            height: 50px;
+            background: var(--white);
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .contact-details h3 {
+            color: var(--white);
+            margin-bottom: 5px;
+            font-size: 1.2rem;
+        }
+        
+        .contact-details p, .contact-details a {
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .contact-details a:hover {
+            color: var(--dark);
+        }
+
+        .map-container {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            height: 100%;
+            min-height: 300px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: var(--transition-smooth);
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+            color: white;
+        }
+
+        footer {
+            background-color: #0a0a0a;
+            color: #aaa;
+            padding: 80px 0 20px 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo .logo-bottom {
+            color: #aaa;
+        }
+
+        .footer-about {
+            margin-top: 20px;
+            margin-bottom: 25px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background: #222;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: var(--transition-smooth);
+        }
+
+        .social-icons a:hover {
+            background: var(--primary-red);
+            transform: translateY(-3px);
+        }
+        
+        .social-icons a:nth-child(2):hover {
+            background: var(--primary-green);
+        }
+
+        .footer-links h4 {
+            color: var(--white);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--primary-red);
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #222;
+            font-size: 0.9rem;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--dark);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background: var(--primary-red);
+            transform: translateY(-5px);
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0) translateX(-50%); }
+            40% { transform: translateY(-20px) translateX(-50%); }
+            60% { transform: translateY(-10px) translateX(-50%); }
+        }
+
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            visibility: hidden;
+            transition: opacity 0.6s ease-out, transform 1.2s ease-out;
+            will-change: opacity, visibility;
+        }
+
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: none;
+            visibility: visible;
+        }
+        
+        .delay-1 { transition-delay: 0.1s; }
+        .delay-2 { transition-delay: 0.2s; }
+        .delay-3 { transition-delay: 0.3s; }
+
+        @media (max-width: 1024px) {
+            .hero h1 { font-size: 3.5rem; }
+            .hero .subtitle { font-size: 1.5rem; }
+            .features-grid { grid-template-columns: repeat(2, 1fr); }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+            .testimonial-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 70px 0; }
+            .mobile-menu-btn { display: block; }
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                height: 100vh;
+                background: var(--white);
+                flex-direction: column;
+                justify-content: center;
+                transition: right 0.4s ease;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            }
+            .nav-links.active { right: 0; }
+            .nav-links a { color: var(--dark) !important; font-size: 1.2rem; }
+            .nav-links .btn-primary {
+                color: var(--white) !important;
+                margin-top: 20px;
+            }
+            .hero h1 { font-size: 2.8rem; }
+            .about-content { grid-template-columns: 1fr; gap: 30px; }
+            .about-img { order: -1; }
+            .contact-container { grid-template-columns: 1fr; padding: 30px; }
+            .testimonial-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero .subtitle { font-size: 1.2rem; }
+            .hero-btns { flex-direction: column; gap: 15px; }
+            .hero p { font-size: 1rem; }
+            .features-grid, .stats-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .service-card { padding: 30px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-container">
+                <div class="logo-top"><span class="logo-alif">ALIF</span> <span class="logo-jet">JET</span></div>
+                <div class="logo-bottom">DIGITAL PRINTING</div>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Hoyga</a></li>
+                <li><a href="#about">Nagu Saabsan</a></li>
+                <li><a href="#services">Adeegyadeena</a></li>
+                <li><a href="#why-us">Maxaa Noo Dooran</a></li>
+                <li><a href="#testimonials">Macaamiil</a></li>
+                <li><a href="#contact">Nala Soo Xiriir</a></li>
+                <li><a href="#contact" class="btn btn-primary">Hel Qiimeyn</a></li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobileBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>ALIF JET DIGITAL PRINTING</h1>
+            <div class="subtitle">Ku Soo Dhawow ALIF JET</div>
+            <p>Waxaan bixinaa adeegyo daabacaad heer sare ah oo Soomaaliya ah. Laga bilaabo kaararka ganacsiga ilaa boorarka, waxaan kuu soo bandhigeynaa daabac cad oo muuqata.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn btn-primary">Adeegyadeena</a>
+                <a href="#contact" class="btn btn-secondary">Nagula Soo Xiriir</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content fade-in-section">
+                <div class="about-text">
+                    <div class="section-header" style="text-align: left;">
+                        <h2>Nagu Saabsan</h2>
+                    </div>
+                    <h3>Fikradaha oo Noqda Wax La Taaban Karo</h3>
+                    <p>ALIF JET DIGITAL PRINTING waxay u heelan tahay bixinta xalal daabacaad oo heer sare ah ganacsiyada cabbir kasta oo Soomaaliya ah. Mashiinno casri ah iyo koox leh hibo, waxaan hubinaynaa in daabac walba ay gaadho tayada ugu sarreysa.</p>
+                    <p>Haddii aad u baahan tahay agab xayeysiin, sumcad ganacsi, ama xayaysiis bannaanka ah oo ballaaran, waxay naga go'an tahay in sumaddaada ay muuqato. Waayo Alif Jet, <strong>Ganacsigaaga Waa Ganacsigeena!</strong></p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check-circle"></i> Tiknoolajiyad daabacaad casri ah</li>
+                        <li><i class="fas fa-check-circle"></i> Waqtiyo dhamaystir degdeg ah</li>
+                        <li><i class="fas fa-check-circle"></i> Koox khabiir ah oo naqshadeyn iyo soo saarid ah</li>
+                        <li><i class="fas fa-check-circle"></i> Qiime tartan leh oo aan tayada ka tanaasulin</li>
+                    </ul>
+                </div>
+                <div class="about-img fade-in-section delay-2">
+                    <img src="https://placehold.co/800x600/111111/FFFFFF?text=Modern+Printing+Facility" alt="Alif Jet Digital Printing Shop" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header fade-in-section">
+                <h2>Adeegyadeena</h2>
+                <p style="margin-top: 15px; color: #666; max-width: 600px; margin-inline: auto;">Xalka daabacaadda oo dhammeystiran oo loogu talagalay in lagu kordhiyo muuqaalka astaantaada.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in-section">
+                    <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+                    <h3>Naqshad Logo</h3>
+                    <p>Naqshad xirfad leh oo logo ah oo si fiican u matala astaantaada.</p>
+                </div>
+                <div class="service-card fade-in-section delay-1">
+                    <div class="service-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Kaararka Ganacsiga</h3>
+                    <p>Kaararka ganacsiga ee tayada sare leh oo leh dhammeystir kala duwan si ay xusuus u noqdaan.</p>
+                </div>
+                <div class="service-card fade-in-section delay-2">
+                    <div class="service-icon"><i class="fas fa-flag"></i></div>
+                    <h3>Boorar</h3>
+                    <p>Boorar gudaha iyo dibadda ah oo xallin sare leh oo loogu talagalay dhacdooyin iyo xayeysiin.</p>
+                </div>
+                <div class="service-card fade-in-section">
+                    <div class="service-icon"><i class="fas fa-image"></i></div>
+                    <h3>Boorarka</h3>
+                    <p>Boorar midab leh oo soo jiidasho leh oo lagu daabacay warqad tayo sare leh si saameyn ugu yeesho.</p>
+                </div>
+                <div class="service-card fade-in-section delay-1">
+                    <div class="service-icon"><i class="fas fa-car"></i></div>
+                    <h3>Astaamayn Gawaarida</h3>
+                    <p>U beddel baabuurta shirkaddaada xayeysiis dhaqdhaqaaqa leh oo leh daboolo adag.</p>
+                </div>
+                <div class="service-card fade-in-section delay-2">
+                    <div class="service-icon"><i class="fas fa-arrows-up-down"></i></div>
+                    <h3>Boorka La Qaadan Karo</h3>
+                    <p>Boorar la qaadi karo, si sahlan loo soo ururiyo oo ku habboon carwooyinka iyo bandhigyada.</p>
+                </div>
+                <div class="service-card fade-in-section">
+                    <div class="service-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3>Kaadhadhka Martiqaadka</h3>
+                    <p>Martiqaadyo qurux badan oo loo habeeyey aroosyada, dhacdooyinka shirkadaha, iyo xafladaha.</p>
+                </div>
+                <div class="service-card fade-in-section delay-1">
+                    <div class="service-icon"><i class="fas fa-sticky-note"></i></div>
+                    <h3>Daabacaadda Sticker-ka</h3>
+                    <p>Stickerro iyo calaamado loo habeeyey xirmo, sumcad, ama xayeysiin.</p>
+                </div>
+                <div class="service-card fade-in-section delay-2">
+                    <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>Daabacaadda Funaanadaha</h3>
+                    <p>Daabacaad shaashad iyo DTF oo tayo sare leh oo loogu talagalay dhar shirkadeed iyo alaab gaar ah.</p>
+                </div>
+                <div class="service-card fade-in-section">
+                    <div class="service-icon"><i class="fas fa-mug-hot"></i></div>
+                    <h3>Daabacaadda Koobabka</h3>
+                    <p>Koobab seramiik ah oo la habeeyey, ku habboon hadiyado shirkadeed ama kuwo gaar ah.</p>
+                </div>
+                <div class="service-card fade-in-section delay-1">
+                    <div class="service-icon"><i class="fas fa-address-card"></i></div>
+                    <h3>Kaadhadh Aqoonsi</h3>
+                    <p>Kaadhadhka aqoonsiga PVC ee adkeysiga leh oo leh lamination iyo xulashooyin sirdoon.</p>
+                </div>
+                <div class="service-card fade-in-section delay-2">
+                    <div class="service-icon"><i class="fas fa-solar-panel"></i></div>
+                    <h3>Boorarka Waaweyn</h3>
+                    <p>Daabacaad flex cabbir weyn oo loogu talagalay xayeysiis bannaanka ah oo muuqda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <div class="section-header fade-in-section">
+                <h2>Maxaa Noo Dooran</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card fade-in-section">
+                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Gaarsiinta Degdega</h3>
+                    <p style="color: #bbb; margin-top: 10px; font-size: 0.9rem;">Waxaan ixtiraamnaa waqtiyadaada kama dambaysta ah oo dhammaan mashruucyada si dhaqso leh u dhammeystirnaa.</p>
+                </div>
+                
+                <div class="feature-card fade-in-section delay-1">
+                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                    <h3>Qiimo La Awoodi Karo</h3>
+                    <p style="color: #bbb; margin-top: 10px; font-size: 0.9rem;">Adeegyo daabacaad tayo sare leh oo leh qiimo tartan ah oo hufan.</p>
+                </div>
+                
+                <div class="feature-card fade-in-section delay-2">
+                    <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                    <h3>Tayada Sare</h3>
+                    <p style="color: #bbb; margin-top: 10px; font-size: 0.9rem;">Waxaan isticmaalnaa agabka iyo khadadka ugu wanaagsan si natiijooyin muuqda oo waara.</p>
+                </div>
+                
+                <div class="feature-card fade-in-section delay-3">
+                    <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Koox Xirfad Leh</h3>
+                    <p style="color: #bbb; margin-top: 10px; font-size: 0.9rem;">Naqshadeeyeyaal iyo hawl-wadeenno khibrad leh oo u heellan in ay kaamil noqdaan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="counter" data-target="1000">0</div>
+                    <span>+</span>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <div class="counter" data-target="500">0</div>
+                    <span>+</span>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item">
+                    <div class="counter" data-target="10">0</div>
+                    <span>+</span>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <div class="counter" data-target="100">0</div>
+                    <span>%</span>
+                    <p>Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header fade-in-section">
+                <h2>Markhaatiyada Macaamiisha</h2>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card fade-in-section">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Alif Jet waxay maamushay dib-u-habeyntii shirkadeed ee dhammaan, laga bilaabo kaararka ganacsiga ilaa xidhitaanka gaadiidkeenna. Tayadu waa mid heer sare ah, kooxduna aad bay u xirfad badan tahay. Si weyn ayay u soo-jeedinayaan!"</p>
+                    <div class="client-info">
+                        <img src="https://placehold.co/100x100/E30613/FFFFFF?text=AH" alt="Ahmed" class="client-img" loading="lazy">
+                        <div class="client-name">
+                            <h4>Ahmed Hassan</h4>
+                            <span>Milkiile Ganacsi</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card fade-in-section delay-1">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Waxaan u baahnayn boorar degdeg ah iyo boorar bandhig loogu diyaariyo dhacdo goor dambe ka dhacday Hargeysa. Alif Jet waxay naga gaarsiisay ka hor jadwalka iyadoon tayada daabacaadda midabkeedu hoos u dhicin."</p>
+                    <div class="client-info">
+                        <img src="https://placehold.co/100x100/00A651/FFFFFF?text=FA" alt="Fadumo" class="client-img" loading="lazy">
+                        <div class="client-name">
+                            <h4>Fadumo Ali</h4>
+                            <span>Agaasimaha Suuqgeynta</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card fade-in-section delay-2">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Waa dukaan daabacaad ugu wanaagsan ee aan la shaqeeyey. Daabacaadda kaararka aqoonsiga waa mid cad, dharka shaqaalahan ku xirnaana waxaa ka muuqata inay soo adkeysatay maydho badan iyada oo aan midabku dhiman. Qiimo fiican oo lacagta ah."</p>
+                    <div class="client-info">
+                        <img src="https://placehold.co/100x100/111111/FFFFFF?text=MJ" alt="Mohamed" class="client-img" loading="lazy">
+                        <div class="client-name">
+                            <h4>Mohamed Jama</h4>
+                            <span>Maamulaha Shaqaalaha</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header fade-in-section">
+                <h2>Nala Soo Xiriir</h2>
+                <p style="margin-top: 15px; color: rgba(255,255,255,0.9);">Ma u diyaar tahay inaad bilowdo mashruucaaga daabacaadda xiga? Nala soo xiriir si aad u hesho qiimeyn.</p>
+            </div>
+            
+            <div class="contact-container fade-in-section">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h3>Meesha Aan Joogno</h3>
+                            <p>Hargeisa, Soomaaliya</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-details">
+                            <h3>Nagala Soo Wac</h3>
+                            <p><a href="tel:0634666613">063 4666613</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <h3>Nuqul Email</h3>
+                            <p><a href="mailto:alifjetsales@gmail.com">alifjetsales@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-details">
+                            <h3>Saacadaha Shaqada</h3>
+                            <p>Sabti - Khamiis: 8:00 AM - 6:00 PM<br>Jimce: Xiran</p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/252634666613" target="_blank" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> Chat WhatsApp
+                    </a>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126487.64335445205!2d43.92383840243552!3d9.56011317079258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1628c11e74f1b5e3%3A0xc0fb1f2c25674c93!2sHargeisa%2C%20Somalia!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo-container footer-logo" style="margin-bottom: 20px; display: inline-flex;">
+                        <div class="logo-top"><span class="logo-alif">ALIF</span> <span class="logo-jet">JET</span></div>
+                        <div class="logo-bottom">DIGITAL PRINTING</div>
+                    </a>
+                    <p style="margin-bottom: 20px; max-width: 400px;">Waxaan bixinaa adeegyo daabacaad dijital oo heer sare ah guud ahaan Soomaaliya. Waxaan iskudaynaa tiknoolajiyad, xirfad, iyo hal-abuurnimo si aan u keenno alaabo ka dhigta ganacsigaaga mid muuqda.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Xiriir Degdeg ah</h4>
+                    <ul>
+                        <li><a href="#home">Hoyga</a></li>
+                        <li><a href="#about">Nagu Saabsan</a></li>
+                        <li><a href="#services">Adeegyadeena</a></li>
+                        <li><a href="#contact">Nala Soo Xiriir</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Adeegyadeena</h4>
+                    <ul>
+                        <li><a href="#services">Astaamayn Gawaarida</a></li>
+                        <li><a href="#services">Boorar Waaweyn</a></li>
+                        <li><a href="#services">Kaararka Ganacsiga</a></li>
+                        <li><a href="#services">Alaabta Shirkadaha</a></li>
+                        <li><a href="#services">Astaamayn</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Alif Jet Digital Printing Co. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('header');
+            const backToTop = document.getElementById('backToTop');
+            const mobileBtn = document.getElementById('mobileBtn');
+            const navLinks = document.getElementById('navLinks');
+
+            const toggleHeader = () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                    backToTop.classList.add('visible');
+                } else {
+                    header.classList.remove('scrolled');
+                    backToTop.classList.remove('visible');
+                }
+            };
+
+            toggleHeader();
+            window.addEventListener('scroll', toggleHeader);
+
+            mobileBtn.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                });
+            });
+
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            const fadeElements = document.querySelectorAll('.fade-in-section');
+            const observerOptions = { threshold: 0.15 };
+
+            const fadeObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            fadeElements.forEach(el => fadeObserver.observe(el));
+
+            const counters = document.querySelectorAll('.counter');
+            const runCounter = target => {
+                const updateCount = () => {
+                    const current = +target.innerText;
+                    const max = +target.getAttribute('data-target');
+                    const step = Math.ceil(max / 100);
+
+                    if (current < max) {
+                        target.innerText = current + step;
+                        setTimeout(updateCount, 20);
+                    } else {
+                        target.innerText = max;
+                    }
+                };
+                updateCount();
+            };
+
+            const counterObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        runCounter(entry.target);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            counters.forEach(counter => counterObserver.observe(counter));
+        });
+    </script>
+</body>
+</html>
